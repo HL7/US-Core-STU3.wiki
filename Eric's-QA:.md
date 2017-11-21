@@ -1,6 +1,10 @@
+### Capstatements
 
-update cap stmnt
-download add Schematrons to list
+1. update cap stmnt
+
+#### Downloads
+
+1. download add Schematrons to list
 
 ### DR: 
 
