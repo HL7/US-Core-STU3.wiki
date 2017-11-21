@@ -14,7 +14,7 @@
 1. remove '(Code Set)'  from summary
 1. "One reference to an encounter in DocumentReference.context.encounter" ? vs "One time period value in DocumentReference.context.period"  need to get documents based on time.
 1. in Quick Start - 
-- bug in the markdown  - need to add a '\' somewhere to get link to stop.
+- bug in the markdown  - need to add a '\\' somewhere to get link to stop.
 
 - remove active links to GETs - not supported
 - remove response classes since part of capstatements
@@ -50,7 +50,7 @@
 1. broken link to DR example 
 
 1. in Quick Start - 
-- bug in the markdown  - need to add a '\' somewhere to get link to stop.
+- bug in the markdown  - need to add a '\\' somewhere to get link to stop.
 1. keep 'Searches to consider for future' ?
 
    
