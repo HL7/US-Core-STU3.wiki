@@ -7,18 +7,18 @@
 1. download add Schematrons to list
 
 ### DR: 
+_Open_
+1. broken link to DR example (link is fixed, sample is out of date)
+1. add example queries for $docref
 
+_Fixed_
 1. It is inspired by ITI-68 in IHE MHD specification -->  It is compatible with the ITI-68 in IHE MHD specification
-
-1. broken link to DR example 
 1. remove '(Code Set)'  from summary
 1. "One reference to an encounter in DocumentReference.context.encounter" ? vs "One time period value in DocumentReference.context.period"  need to get documents based on time.
 1. in Quick Start - 
 - bug in the markdown  - need to add a '\\' somewhere to get link to stop.
-
 - remove active links to GETs - not supported
 - remove response classes since part of capstatements
-- add example queries for $docref
 - remove extra query at bottom of page?  is this a cut and paste error?
 
 ### $docref
