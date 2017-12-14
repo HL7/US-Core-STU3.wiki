@@ -54,4 +54,12 @@ _Fixed_
 - bug in the markdown  - need to add a '\\' somewhere to get link to stop.  - fixed
 1. keep 'Searches to consider for future' ?
 
+### Todo 
+
+1. add TOC
+
+1. update history.md and changenotes.md
+
+1. add breadcrumbs (probably after ballot)
+
    
