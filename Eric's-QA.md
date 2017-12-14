@@ -23,9 +23,9 @@ _Fixed_
 
 ### $docref
 
-1. for 'THIS MD SEEMS TO BE REQUIRED….will remove?' need add inline example
-1.  I think that patient input parameter should be type url.  
-1.  changee type fro Codeable to string (token search type)
+1. for 'THIS MD SEEMS TO BE REQUIRED….will remove?' need add inline example -fixed
+1.  I think that patient input parameter should be type url.  - no change 
+1.  changee type fro Codeable to string (token search type)  - no change
 
 ### Encounter
 _Open_
@@ -51,7 +51,7 @@ _Fixed_
 1. broken link to DR example 
 
 1. in Quick Start - 
-- bug in the markdown  - need to add a '\\' somewhere to get link to stop.
+- bug in the markdown  - need to add a '\\' somewhere to get link to stop.  - fixed
 1. keep 'Searches to consider for future' ?
 
    
