@@ -1,15 +1,21 @@
 ### Capstatements
 
-1. update cap stmnt
+1. Need QA conformance.md
+1. How do I implement SHOULD in DocumentReference search?
+1. How do require support for $docref operation?
+1. How do I require composite Searches in PractitionerRole?
+1. Need to fix update narrative at top of both Client and Server.
 
 #### Downloads
 
-1. download add Schematrons to list
+_Fixed_ 
+
+download add Schematrons to list
 
 ### DR: 
 _Open_
 1. broken link to DR example (link is fixed, sample is out of date)
-1. add example queries for $docref
+
 
 _Fixed_
 1. It is inspired by ITI-68 in IHE MHD specification -->  It is compatible with the ITI-68 in IHE MHD specification
@@ -20,6 +26,7 @@ _Fixed_
 - remove active links to GETs - not supported
 - remove response classes since part of capstatements
 - remove extra query at bottom of page?  is this a cut and paste error?
+1. add example queries for $docref
 
 ### $docref
 
@@ -30,9 +37,6 @@ _Fixed_
 ### Encounter
 _Open_
 1. need example
-1. change 'At least one type in Encounter.type ADD VALUE SET - DAF value set?, FHIR Core?'  to 'At least one type in Encounter.type which is bound to/has a extensible/example binding to: - DAF value set?, FHIR Core?'
-1. Quick start:
-   - search by patient,type and status,  what about period etc?
 
 _Fixed_
 1. 'encoutner' 
@@ -44,6 +48,9 @@ _Fixed_
 1. 'One or more Encounter.diagnosis.condition to specify the encounter diagnosis.' to 'One or more Encounter.diagnosis.condition'
 1. 'A disposition in Encounter.hospitalization.dischargeDisposition which is bound to/has a extensible/example binding to:...'
 1. 'The location of the encounter in Encounter.location' to 'One or more locations in Encounter.location'
+1. change 'At least one type in Encounter.type ADD VALUE SET - DAF value set?, FHIR Core?'  to 'At least one type in Encounter.type which is bound to/has a extensible/example binding to: - DAF value set?, FHIR Core?'
+1. Quick start:
+   - search by patient,type and status,  what about period etc?
 
 ### PractitionerRole
 1. change 
